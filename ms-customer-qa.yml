@@ -1,0 +1,10 @@
+build:
+  version: "3.0"
+customers:
+  message: "Welcome to iTeam cash bank-customers GIT-L QA APIs"
+  contactDetails:
+    name: "haikel Kaalii - QA Leader"
+    mail: "aikel.kaalii@iteam-univ.tn"
+  onCallSupport:
+    - (216) 25 222 333
+    - (216) 97 111 666

@@ -1,0 +1,10 @@
+build:
+  version: "2.0"
+customers:
+  message: "Welcome to iTeam cash bank-customers GIT-L PROD APIs"
+  contactDetails:
+    name: "Wided Arfaoui - Product Owner"
+    mail: "wided.arfaoui@iteam-univ.tn"
+  onCallSupport:
+    - (216) 25 999 555
+    - (216) 97 333 666

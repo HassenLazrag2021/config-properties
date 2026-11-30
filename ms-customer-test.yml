@@ -1,0 +1,10 @@
+build:
+  version: "4.0"
+customers:
+  message: "Welcome to iTeam cash bank-customers GIT-L TEST APIs"
+  contactDetails:
+    name: "Moamed Chiheb Ben Jeddou - Tester Ingineer"
+    mail: "eya.kouki@iteam-univ.tn"
+  onCallSupport:
+    - (216) 25 123 555
+    - (216) 97 222 111
